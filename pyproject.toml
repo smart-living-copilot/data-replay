@@ -1,6 +1,9 @@
 [project]
 name = "wot-replay"
-version = "0.1.0"
+version = "0.2.0"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md", "THIRD_PARTY_NOTICES.md", "licenses/*.txt"]
+readme = "README.md"
 description = "Replay server for offline WoT IoT data"
 requires-python = ">=3.12"
 dependencies = [
@@ -15,11 +18,17 @@ dependencies = [
 wot-replay = "cli:main"
 
 [tool.setuptools]
+include-package-data = false
 py-modules = ["cli", "replay_server", "td_generator", "build_fixtures"]
 
 [tool.setuptools.packages.find]
-include = ["providers*"]
+include = ["providers", "providers.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"providers.contextact_a4h" = ["sources.yaml"]
+"providers.shed_eu" = ["sources.yaml"]
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"

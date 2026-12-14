@@ -1,2 +1,16 @@
-*.db
-*.csv
+# Only code and the two public provider defaults belong in the image.
+**
+!requirements.txt
+!pyproject.toml
+!build_fixtures.py
+!cli.py
+!replay_server.py
+!td_generator.py
+!providers/*.py
+!providers/*/*.py
+!providers/contextact_a4h/sources.yaml
+!providers/shed_eu/sources.yaml
+!LICENSE
+!NOTICE.md
+!THIRD_PARTY_NOTICES.md
+!licenses/*.txt
