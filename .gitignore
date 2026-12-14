@@ -16,3 +16,5 @@ wot-replay/fixtures.db
 *.db
 *.csv
 providers/smartlivingnext/sources.yaml
+/.generated/
+/build/
